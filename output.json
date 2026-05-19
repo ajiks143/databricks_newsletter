@@ -1,22 +1,70 @@
 {
   "item_count": 471,
-  "errors": [
+  "errors": [],
+  "items": [
     {
-      "source_id": "databricks_whats_new",
-      "message": "404 Client Error: Not Found for url: https://www.databricks.com/product/whats-new"
+      "source_id": "databricks_main_feed",
+      "source_name": "Databricks Blog (main RSS)",
+      "title": "How Deutsche B\u00f6rse built a generative AI tool to tackle the large-scale migration of   Zeppelin notebooks to Databricks",
+      "url": "https://www.databricks.com/blog/how-deutsche-borse-built-generative-ai-tool-tackle-large-scale-migration-zeppelin-notebooks",
+      "published_at": "2026-05-19T03:30:00+00:00",
+      "summary": "At Deutsche B\u00f6rse Group, our StatistiX platform provides approximately 95% of all...",
+      "tags": [
+        "blog",
+        "product",
+        "engineering"
+      ],
+      "category": "blogs",
+      "kind": "feed_entry"
     },
     {
-      "source_id": "community_get_started",
-      "message": "403 Client Error: Forbidden for url: https://community.databricks.com/t5/get-started-discussions/bd-p/get-started"
-    }
-  ],
-  "items": [
+      "source_id": "github_databricks_org",
+      "source_name": "databricks GitHub organization",
+      "title": "databricks/learning-spark",
+      "url": "https://github.com/databricks/learning-spark",
+      "published_at": "2026-05-19T02:19:54+00:00",
+      "summary": "Example code from Learning Spark book",
+      "tags": [
+        "github",
+        "open_source"
+      ],
+      "category": "github.org_api",
+      "kind": "github_repo"
+    },
+    {
+      "source_id": "github_databricks_org",
+      "source_name": "databricks GitHub organization",
+      "title": "databricks/app-templates",
+      "url": "https://github.com/databricks/app-templates",
+      "published_at": "2026-05-19T01:11:32+00:00",
+      "summary": null,
+      "tags": [
+        "github",
+        "open_source"
+      ],
+      "category": "github.org_api",
+      "kind": "github_repo"
+    },
+    {
+      "source_id": "github_databricks_org",
+      "source_name": "databricks GitHub organization",
+      "title": "databricks/ucode",
+      "url": "https://github.com/databricks/ucode",
+      "published_at": "2026-05-19T00:24:26+00:00",
+      "summary": null,
+      "tags": [
+        "github",
+        "open_source"
+      ],
+      "category": "github.org_api",
+      "kind": "github_repo"
+    },
     {
       "source_id": "github_databricks_org",
       "source_name": "databricks GitHub organization",
       "title": "databricks/cli",
       "url": "https://github.com/databricks/cli",
-      "published_at": "2026-05-18T11:02:24+00:00",
+      "published_at": "2026-05-18T23:22:08+00:00",
       "summary": "Databricks CLI",
       "tags": [
         "github",
@@ -24,6 +72,191 @@
       ],
       "category": "github.org_api",
       "kind": "github_repo"
+    },
+    {
+      "source_id": "github_databricks_org",
+      "source_name": "databricks GitHub organization",
+      "title": "databricks/databricks-agent-skills",
+      "url": "https://github.com/databricks/databricks-agent-skills",
+      "published_at": "2026-05-18T23:21:30+00:00",
+      "summary": null,
+      "tags": [
+        "github",
+        "open_source"
+      ],
+      "category": "github.org_api",
+      "kind": "github_repo"
+    },
+    {
+      "source_id": "github_databricks_org",
+      "source_name": "databricks GitHub organization",
+      "title": "databricks/officeqa",
+      "url": "https://github.com/databricks/officeqa",
+      "published_at": "2026-05-18T22:30:03+00:00",
+      "summary": "Repository for getting started with the OfficeQA Benchmark.",
+      "tags": [
+        "github",
+        "open_source"
+      ],
+      "category": "github.org_api",
+      "kind": "github_repo"
+    },
+    {
+      "source_id": "github_databricks_org",
+      "source_name": "databricks GitHub organization",
+      "title": "databricks/devhub",
+      "url": "https://github.com/databricks/devhub",
+      "published_at": "2026-05-18T22:02:32+00:00",
+      "summary": "DevHub (databricks.com/devhub) is the developer site for building on Databricks.",
+      "tags": [
+        "github",
+        "open_source"
+      ],
+      "category": "github.org_api",
+      "kind": "github_repo"
+    },
+    {
+      "source_id": "github_databricks_org",
+      "source_name": "databricks GitHub organization",
+      "title": "databricks/sjsonnet",
+      "url": "https://github.com/databricks/sjsonnet",
+      "published_at": "2026-05-18T21:51:15+00:00",
+      "summary": null,
+      "tags": [
+        "github",
+        "open_source"
+      ],
+      "category": "github.org_api",
+      "kind": "github_repo"
+    },
+    {
+      "source_id": "github_databricks_org",
+      "source_name": "databricks GitHub organization",
+      "title": "databricks/tmm",
+      "url": "https://github.com/databricks/tmm",
+      "published_at": "2026-05-18T18:45:35+00:00",
+      "summary": null,
+      "tags": [
+        "github",
+        "open_source"
+      ],
+      "category": "github.org_api",
+      "kind": "github_repo"
+    },
+    {
+      "source_id": "github_databricks_org",
+      "source_name": "databricks GitHub organization",
+      "title": "databricks/protoc-gen-jsonschema",
+      "url": "https://github.com/databricks/protoc-gen-jsonschema",
+      "published_at": "2026-05-18T15:12:36+00:00",
+      "summary": "Protobuf to JSON-Schema compiler",
+      "tags": [
+        "github",
+        "open_source"
+      ],
+      "category": "github.org_api",
+      "kind": "github_repo"
+    },
+    {
+      "source_id": "github_databricks_org",
+      "source_name": "databricks GitHub organization",
+      "title": "databricks/Spark-The-Definitive-Guide",
+      "url": "https://github.com/databricks/Spark-The-Definitive-Guide",
+      "published_at": "2026-05-18T14:53:36+00:00",
+      "summary": "Spark: The Definitive Guide's Code Repository",
+      "tags": [
+        "github",
+        "open_source"
+      ],
+      "category": "github.org_api",
+      "kind": "github_repo"
+    },
+    {
+      "source_id": "databricks_main_feed",
+      "source_name": "Databricks Blog (main RSS)",
+      "title": "Announcing the Databricks analytics engineer learning pathway",
+      "url": "https://www.databricks.com/blog/announcing-databricks-analytics-engineer-learning-pathway",
+      "published_at": "2026-05-18T14:46:06+00:00",
+      "summary": "Today, we are launching the new&nbsp;Databricks Analytics Engineer Learning Pathway. This...",
+      "tags": [
+        "blog",
+        "product",
+        "engineering"
+      ],
+      "category": "blogs",
+      "kind": "feed_entry"
+    },
+    {
+      "source_id": "community_announcements_rss",
+      "source_name": "Databricks Community \u2014 announcements",
+      "title": "CUSTOMER STORY | NAB\u2019s Journey to 100% Declarative Pipelines",
+      "url": "https://community.databricks.com/t5/announcements/customer-story-nab-s-journey-to-100-declarative-pipelines/m-p/157183#M811",
+      "published_at": "2026-05-18T14:10:54+00:00",
+      "summary": "<p><i><span>\"Lakeflow helps our team level up. I don\u2019t need to spend another three months training and coaching people \u2013 everything is unified in one framework.\"<br /></span></i><strong>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; - Dheeraj Puli, Head of Data Reliability Engineering, National Australia Bank</strong></p>\n<p></p>\n<p><strong>National Australia Bank (NAB)</strong><span> is modernizing its enterprise data platform by standardizing on </span><strong>Spark Declarative Pipelines with Databricks Lakeflow</strong><span>. By replacing hand-written Spark and legacy ETL with a more consistent, declarative approach, NAB is simplifying pipeline development at scale, improving reliability, and moving closer to a streaming-first architecture across the bank.</span></p>\n<p><font size=\"4\"><strong>Key highlights:</strong></font></p>\n<ul>\n<li style=\"font-weight: 400;\"><strong>1,800 Spark Declarative Pipelines running on Databricks Lakeflow:</strong><span> NAB is scaling a common framework across a large enterprise data estate used by </span><strong>300\u2013400 engineers</strong><span>.</span></li>\n<li style=\"font-weight: 400;\"><strong>Job success rate improved from 86% to 99.6%:</strong><span> Standardization and built-in reliability are helping NAB run pipelines more consistently in production.</span></li>\n<li style=\"font-weight: 400;\"><strong>80% less transformation complexity:</strong><span> Some pipelines were reduced from highly complex custom logic to a much simpler declarative design, lowering operational risk and cognitive load.</span></li>\n<li style=\"font-weight: 400;\"><strong>Faster path to streaming data:</strong><span> NAB has already standardized </span><strong>100% of Bronze pipelines declaratively</strong><span> and migrated roughly </span><strong>50% of Silver</strong><span>, with a long-term goal of end-to-end streaming from Bronze to Gold.</span></li>\n<li style=\"font-weight: 400;\"><strong>Simpler onboarding and operations:</strong><span> Instead of training teams on multiple patterns and custom frameworks, Lakeflow gives engineers one consistent way to build and operate Spark pipelines.</span></li>\n</ul>\n<p class=\"p8i6j01 paragraph\"><a href=\"https://www.databricks.com/customers/national-australian-bank-nab?utm_source=bambu&amp;utm_medium=social&amp;utm_campaign=advocacy\" rel=\"noopener\" style=\"background-color: #ff3621; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; font-weight: bold; display: inline-block;\" target=\"_blank\"><span class=\"lia-unicode-emoji\" title=\":link:\">\ud83d\udd17</span>&nbsp;Check out the full story here&nbsp;<span class=\"lia-unicode-emoji\" title=\":backhand_index_pointing_left:\">\ud83d\udc48</span></a>&nbsp;</p>",
+      "tags": [
+        "community",
+        "announcements"
+      ],
+      "category": "community",
+      "kind": "feed_entry"
+    },
+    {
+      "source_id": "github_databricks_org",
+      "source_name": "databricks GitHub organization",
+      "title": "databricks/bundle-examples",
+      "url": "https://github.com/databricks/bundle-examples",
+      "published_at": "2026-05-18T14:02:57+00:00",
+      "summary": "Examples of Databricks Asset Bundles",
+      "tags": [
+        "github",
+        "open_source"
+      ],
+      "category": "github.org_api",
+      "kind": "github_repo"
+    },
+    {
+      "source_id": "github_databricks_org",
+      "source_name": "databricks GitHub organization",
+      "title": "databricks/scala-style-guide",
+      "url": "https://github.com/databricks/scala-style-guide",
+      "published_at": "2026-05-18T12:24:13+00:00",
+      "summary": "Databricks Scala Coding Style Guide",
+      "tags": [
+        "github",
+        "open_source"
+      ],
+      "category": "github.org_api",
+      "kind": "github_repo"
+    },
+    {
+      "source_id": "github_cli_releases",
+      "source_name": "Databricks CLI",
+      "title": "v0.299.2",
+      "url": "https://github.com/databricks/cli/releases/tag/v0.299.2",
+      "published_at": "2026-05-18T12:12:47+00:00",
+      "summary": "<h2>Release v0.299.2 (2026-05-13)</h2>\n<h3>Notable Changes</h3>\n<ul>\n<li>Breaking change: <code>vector_search_endpoints</code> renamed <code>min_qps</code> to <code>target_qps</code> in DABs configuration and the <code>vector-search-endpoints</code> commands, following the SDK rename in v0.131.0. Update any <code>databricks.yml</code> using <code>min_qps:</code> to <code>target_qps:</code> and any CLI invocations using <code>--min-qps</code> to <code>--target-qps</code>.</li>\n</ul>\n<h3>CLI</h3>\n<ul>\n<li><code>auth login</code> no longer falls back to plaintext when the OS keyring is reachable but locked. The unlock prompt shown by the probe now runs in parallel with the OAuth flow, and the token is stored in the keyring once the user has typed their password.</li>\n<li><code>databricks auth describe</code> now reports where U2M (<code>databricks-cli</code>) tokens are stored: <code>plaintext</code> (<code>~/.databricks/token-cache.json</code>) or <code>secure</code> (OS keyring), and the source of the choice (env var, config setting, or default).</li>\n<li>Marked the default profile in the interactive pickers shown by <code>databricks auth switch</code>, <code>databricks auth logout</code>, <code>databricks auth token</code>, and <code>databricks auth login</code>, and moved it to the top of the list. <code>databricks auth login</code> and <code>databricks auth logout</code> now offer the same selectors as <code>databricks auth token</code> and <code>databricks auth switch</code> respectively.</li>\n<li>The interactive auth profile pickers now start in search mode so typing immediately filters the list, and the action entries (<code>+ Create a new profile</code>, <code>\u2192 Enter a host URL manually</code>) are visually distinct from real profiles and stay visible regardless of the search query.</li>\n<li>Shortened the host prompt label shown after <code>\u2192 Enter a host URL manually</code> in <code>databricks auth login</code> so the prompt no longer leaves stale lines on screen when typing or pasting a host URL.</li>\n</ul>\n<h3>Bundles</h3>\n<ul>\n<li>\n<p>Stop applying <code>presets.name_prefix</code> (and the dev-mode <code>[dev &lt;user&gt;]</code> rename) to <code>vector_search_endpoints</code> (<a href=\"https://github.com/databricks/cli/pull/5209\">#5209</a>).</p>\n</li>\n<li>\n<p>Fix <code>bundle generate</code> job to preserve nested notebook directory structure (<a href=\"https://github.com/databricks/cli/pull/4596\">#4596</a>)</p>\n</li>\n<li>\n<p>Propagate authentication environment (including <code>DATABRICKS_CONFIG_PROFILE</code>) to the <code>experimental.python</code> subprocess so bundle validate/deploy no longer fails with a multi-profile host ambiguity error when several profiles in <code>~/.databrickscfg</code> share the same host.</p>\n</li>\n<li>\n<p>Fixed <code>--force-pull</code> on <code>bundle summary</code> and <code>bundle open</code> so the flag bypasses the local state cache and reads state from the workspace.</p>\n</li>\n</ul>\n<h3>Dependency updates</h3>\n<ul>\n<li>Bump Go toolchain to 1.25.10 (<a href=\"https://github.com/databricks/cli/pull/5213\">#5213</a>).</li>\n<li>Bump <code>github.com/databricks/databricks-sdk-go</code> from v0.128.0 to v0.132.0.</li>\n<li>Bump Terraform provider to v1.115.0.</li>\n</ul>",
+      "tags": [
+        "github",
+        "cli",
+        "releases"
+      ],
+      "category": "github.releases",
+      "kind": "github_release"
+    },
+    {
+      "source_id": "databricks_main_feed",
+      "source_name": "Databricks Blog (main RSS)",
+      "title": "The question your commercial data should already be able to answer",
+      "url": "https://www.databricks.com/blog/question-your-commercial-data-should-already-be-able-answer",
+      "published_at": "2026-05-18T12:00:00+00:00",
+      "summary": "Seventy to eighty percent of patients with transthyretin amyloid cardiomyopathy (ATTR-CM), a progressive...",
+      "tags": [
+        "blog",
+        "product",
+        "engineering"
+      ],
+      "category": "blogs",
+      "kind": "feed_entry"
     },
     {
       "source_id": "github_databricks_org",
@@ -144,20 +377,6 @@
     {
       "source_id": "github_databricks_org",
       "source_name": "databricks GitHub organization",
-      "title": "databricks/tmm",
-      "url": "https://github.com/databricks/tmm",
-      "published_at": "2026-05-18T08:50:53+00:00",
-      "summary": null,
-      "tags": [
-        "github",
-        "open_source"
-      ],
-      "category": "github.org_api",
-      "kind": "github_repo"
-    },
-    {
-      "source_id": "github_databricks_org",
-      "source_name": "databricks GitHub organization",
       "title": "databricks/terraform-provider-databricks",
       "url": "https://github.com/databricks/terraform-provider-databricks",
       "published_at": "2026-05-18T08:30:41+00:00",
@@ -200,74 +419,19 @@
       "kind": "github_release"
     },
     {
-      "source_id": "github_databricks_org",
-      "source_name": "databricks GitHub organization",
-      "title": "databricks/learning-spark",
-      "url": "https://github.com/databricks/learning-spark",
-      "published_at": "2026-05-17T22:55:32+00:00",
-      "summary": "Example code from Learning Spark book",
+      "source_id": "docs_product_rss",
+      "source_name": "Platform & product release notes (RSS)",
+      "title": "Unified runs list is generally available",
+      "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/may#unified-runs-list-is-generally-available",
+      "published_at": "2026-05-18T00:00:00+00:00",
+      "summary": "<p>You can now view all of your job and pipeline runs in the updated <strong>Runs</strong> list. Track all of your pipeline runs in one place and filter by status, time, run-as user, run ID, and error codes in real time. Spot trends using the visualization and summary of the current top five error codes. See <a href=\"/aws/en/jobs/monitor#view-runs\">View recent runs across all jobs and pipelines</a>.</p>",
       "tags": [
-        "github",
-        "open_source"
+        "release_notes",
+        "platform",
+        "aws"
       ],
-      "category": "github.org_api",
-      "kind": "github_repo"
-    },
-    {
-      "source_id": "github_databricks_org",
-      "source_name": "databricks GitHub organization",
-      "title": "databricks/devhub",
-      "url": "https://github.com/databricks/devhub",
-      "published_at": "2026-05-17T21:50:26+00:00",
-      "summary": "DevHub (databricks.com/devhub) is the developer site for building on Databricks.",
-      "tags": [
-        "github",
-        "open_source"
-      ],
-      "category": "github.org_api",
-      "kind": "github_repo"
-    },
-    {
-      "source_id": "github_databricks_org",
-      "source_name": "databricks GitHub organization",
-      "title": "databricks/app-templates",
-      "url": "https://github.com/databricks/app-templates",
-      "published_at": "2026-05-17T11:47:25+00:00",
-      "summary": null,
-      "tags": [
-        "github",
-        "open_source"
-      ],
-      "category": "github.org_api",
-      "kind": "github_repo"
-    },
-    {
-      "source_id": "github_databricks_org",
-      "source_name": "databricks GitHub organization",
-      "title": "databricks/Spark-The-Definitive-Guide",
-      "url": "https://github.com/databricks/Spark-The-Definitive-Guide",
-      "published_at": "2026-05-17T11:05:46+00:00",
-      "summary": "Spark: The Definitive Guide's Code Repository",
-      "tags": [
-        "github",
-        "open_source"
-      ],
-      "category": "github.org_api",
-      "kind": "github_repo"
-    },
-    {
-      "source_id": "github_databricks_org",
-      "source_name": "databricks GitHub organization",
-      "title": "databricks/officeqa",
-      "url": "https://github.com/databricks/officeqa",
-      "published_at": "2026-05-17T08:50:15+00:00",
-      "summary": "Repository for getting started with the OfficeQA Benchmark.",
-      "tags": [
-        "github",
-        "open_source"
-      ],
-      "category": "github.org_api",
-      "kind": "github_repo"
+      "category": "release_notes",
+      "kind": "feed_entry"
     },
     {
       "source_id": "github_databricks_org",
@@ -340,34 +504,6 @@
       "kind": "github_repo"
     },
     {
-      "source_id": "github_databricks_org",
-      "source_name": "databricks GitHub organization",
-      "title": "databricks/sjsonnet",
-      "url": "https://github.com/databricks/sjsonnet",
-      "published_at": "2026-05-16T00:42:06+00:00",
-      "summary": null,
-      "tags": [
-        "github",
-        "open_source"
-      ],
-      "category": "github.org_api",
-      "kind": "github_repo"
-    },
-    {
-      "source_id": "github_databricks_org",
-      "source_name": "databricks GitHub organization",
-      "title": "databricks/ucode",
-      "url": "https://github.com/databricks/ucode",
-      "published_at": "2026-05-15T22:13:10+00:00",
-      "summary": null,
-      "tags": [
-        "github",
-        "open_source"
-      ],
-      "category": "github.org_api",
-      "kind": "github_repo"
-    },
-    {
       "source_id": "community_announcements_rss",
       "source_name": "Databricks Community \u2014 announcements",
       "title": "Learning Series | Machine Learning Model Deployment",
@@ -402,20 +538,6 @@
       "url": "https://github.com/databricks/reference-apps",
       "published_at": "2026-05-15T15:43:07+00:00",
       "summary": "Spark reference applications",
-      "tags": [
-        "github",
-        "open_source"
-      ],
-      "category": "github.org_api",
-      "kind": "github_repo"
-    },
-    {
-      "source_id": "github_databricks_org",
-      "source_name": "databricks GitHub organization",
-      "title": "databricks/protoc-gen-jsonschema",
-      "url": "https://github.com/databricks/protoc-gen-jsonschema",
-      "published_at": "2026-05-15T15:14:01+00:00",
-      "summary": "Protobuf to JSON-Schema compiler",
       "tags": [
         "github",
         "open_source"
@@ -484,18 +606,19 @@
       "kind": "github_release"
     },
     {
-      "source_id": "github_databricks_org",
-      "source_name": "databricks GitHub organization",
-      "title": "databricks/databricks-agent-skills",
-      "url": "https://github.com/databricks/databricks-agent-skills",
-      "published_at": "2026-05-15T01:43:32+00:00",
-      "summary": null,
+      "source_id": "docs_product_rss",
+      "source_name": "Platform & product release notes (RSS)",
+      "title": "Recover a deleted Lakebase project within 7 days",
+      "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/may#recover-a-deleted-lakebase-project-within-7-days",
+      "published_at": "2026-05-15T00:00:00+00:00",
+      "summary": "<p>When you delete a Lakebase project, it now enters a soft-deleted state for 7 days before permanent deletion. You can recover the project during that window, restoring all branches, databases, endpoints, and project settings. See <a href=\"/aws/en/oltp/projects/manage-projects#recover-project\">Recover a deleted project</a>.</p>",
       "tags": [
-        "github",
-        "open_source"
+        "release_notes",
+        "platform",
+        "aws"
       ],
-      "category": "github.org_api",
-      "kind": "github_repo"
+      "category": "release_notes",
+      "kind": "feed_entry"
     },
     {
       "source_id": "docs_product_rss",
@@ -587,20 +710,6 @@
       "kind": "github_repo"
     },
     {
-      "source_id": "github_databricks_org",
-      "source_name": "databricks GitHub organization",
-      "title": "databricks/zerobus-sdk",
-      "url": "https://github.com/databricks/zerobus-sdk",
-      "published_at": "2026-05-14T16:29:19+00:00",
-      "summary": "Databricks's Zerobus Ingest SDKs",
-      "tags": [
-        "github",
-        "open_source"
-      ],
-      "category": "github.org_api",
-      "kind": "github_repo"
-    },
-    {
       "source_id": "community_announcements_rss",
       "source_name": "Databricks Community \u2014 announcements",
       "title": "\ud83c\udf1f Community Pulse: Your Weekly Roundup! May 04 \u2013 10, 2026",
@@ -612,65 +721,6 @@
         "announcements"
       ],
       "category": "community",
-      "kind": "feed_entry"
-    },
-    {
-      "source_id": "github_databricks_org",
-      "source_name": "databricks GitHub organization",
-      "title": "databricks/megablocks",
-      "url": "https://github.com/databricks/megablocks",
-      "published_at": "2026-05-14T09:07:02+00:00",
-      "summary": null,
-      "tags": [
-        "github",
-        "open_source"
-      ],
-      "category": "github.org_api",
-      "kind": "github_repo"
-    },
-    {
-      "source_id": "docs_product_rss",
-      "source_name": "Platform & product release notes (RSS)",
-      "title": "Dashboard enhancements and bug fixes",
-      "url": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes",
-      "published_at": "2026-05-14T00:00:00+00:00",
-      "summary": "<ul>\n<li><strong>Error bars on line charts</strong>: Line charts now support displaying error bars as bands.</li>\n<li><strong>Cross-filtering and drill-through</strong>: Line, combo, and area charts now support cross-filtering and drill-through filters. See <a href=\"/aws/en/dashboards/manage/filters#drill-through-filter\">Use drill-through to filter data</a>.</li>\n<li><strong>Custom SQL measure bug fix (Public Preview)</strong>: Fixed a bug where a measure defined using the custom SQL option would fail if a dataset-scoped measure didn't specify the full name path. For example, <code>sum(orders.field)</code> was previously required rather than <code>sum(field)</code>.</li>\n</ul>",
-      "tags": [
-        "release_notes",
-        "platform",
-        "aws"
-      ],
-      "category": "release_notes",
-      "kind": "feed_entry"
-    },
-    {
-      "source_id": "docs_product_rss",
-      "source_name": "Platform & product release notes (RSS)",
-      "title": "Genie enhancements and bug fixes",
-      "url": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-enhancements-and-bug-fixes",
-      "published_at": "2026-05-14T00:00:00+00:00",
-      "summary": "<ul>\n<li><strong>Additional Genie chat audit logs</strong>: Nine new <code>genieChat</code> audit events are now available for granular tracking: <code>mcpToolInvocation</code>, <code>steerGenieChatConversation</code>, <code>updateGenieChatConversationFeedback</code>, <code>cancelGenieChatConversation</code>, <code>getGenieChatConversation</code>, and scheduled task operations (<code>createScheduledTask</code>, <code>getScheduledTask</code>, <code>updateScheduledTask</code>, <code>deleteScheduledTask</code>). See <a href=\"/aws/en/admin/account-settings/audit-logs#genie-chat\">Genie chat events</a>.</li>\n<li><strong>Chat input fix</strong>: Fixed a bug where text lingered in the chat input field after submission.</li>\n<li><strong>Genie Code dashboard visualization authoring</strong>: Genie Code can now author the full set of dashboard visualization configuration options.</li>\n<li><strong>Simplified email text formatting for scheduled tasks</strong>: Email text formatting for scheduled tasks is now more viewer friendly.</li>\n</ul>",
-      "tags": [
-        "release_notes",
-        "platform",
-        "aws"
-      ],
-      "category": "release_notes",
-      "kind": "feed_entry"
-    },
-    {
-      "source_id": "docs_product_rss",
-      "source_name": "Platform & product release notes (RSS)",
-      "title": "Genie Space enhancements and bug fixes",
-      "url": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-space-enhancements-and-bug-fixes",
-      "published_at": "2026-05-14T00:00:00+00:00",
-      "summary": "<ul>\n<li><strong>Create API instruction limits raised</strong>: The create API now enforces the same limits as the UI for instruction creation. The maximum characters for query text has been raised from 20,000 to 40,000.</li>\n<li><strong>Answer now in Agent mode (Public Preview)</strong>: Users can click <strong>Answer now</strong> to stop Agent mode reasoning and get an answer based on the existing context. See <a href=\"/aws/en/genie/agent-mode\">Agent mode in Genie Spaces</a>.</li>\n<li><strong>Request review on Agent mode (Public Preview) conversations</strong>: Users can now request a review on Agent mode conversations. See <a href=\"/aws/en/genie/monitor#response-feedback\"> Response feedback</a>.</li>\n<li><strong>Conversation history bug fix</strong>: Fixed a bug where the conversation history list would only show the current conversation.</li>\n<li><strong>Genie Code citation links for monitoring</strong>: When using <strong>Analyze space usage</strong>, Genie Code responses now include citations. Click a citation to open the relevant conversation directly in the Genie Code thread. See <a href=\"/aws/en/genie/monitor#usage-trends\">Review usage and trends</a>.</li>\n</ul>",
-      "tags": [
-        "release_notes",
-        "platform",
-        "aws"
-      ],
-      "category": "release_notes",
       "kind": "feed_entry"
     },
     {
@@ -749,6 +799,51 @@
       "kind": "feed_entry"
     },
     {
+      "source_id": "docs_product_rss",
+      "source_name": "Platform & product release notes (RSS)",
+      "title": "Dashboard enhancements and bug fixes",
+      "url": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes",
+      "published_at": "2026-05-14T00:00:00+00:00",
+      "summary": "<ul>\n<li><strong>Error bars on line charts</strong>: Line charts now support displaying error bars as bands.</li>\n<li><strong>Cross-filtering and drill-through</strong>: Line, combo, and area charts now support cross-filtering and drill-through filters. See <a href=\"/aws/en/dashboards/manage/filters#drill-through-filter\">Use drill-through to filter data</a>.</li>\n<li><strong>Custom SQL measure bug fix (Public Preview)</strong>: Fixed a bug where a measure defined using the custom SQL option would fail if a dataset-scoped measure didn't specify the full name path. For example, <code>sum(orders.field)</code> was previously required rather than <code>sum(field)</code>.</li>\n</ul>",
+      "tags": [
+        "release_notes",
+        "platform",
+        "aws"
+      ],
+      "category": "release_notes",
+      "kind": "feed_entry"
+    },
+    {
+      "source_id": "docs_product_rss",
+      "source_name": "Platform & product release notes (RSS)",
+      "title": "Genie enhancements and bug fixes",
+      "url": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-enhancements-and-bug-fixes",
+      "published_at": "2026-05-14T00:00:00+00:00",
+      "summary": "<ul>\n<li><strong>Additional Genie chat audit logs</strong>: Nine new <code>genieChat</code> audit events are now available for granular tracking: <code>mcpToolInvocation</code>, <code>steerGenieChatConversation</code>, <code>updateGenieChatConversationFeedback</code>, <code>cancelGenieChatConversation</code>, <code>getGenieChatConversation</code>, and scheduled task operations (<code>createScheduledTask</code>, <code>getScheduledTask</code>, <code>updateScheduledTask</code>, <code>deleteScheduledTask</code>). See <a href=\"/aws/en/admin/account-settings/audit-logs#genie-chat\">Genie chat events</a>.</li>\n<li><strong>Chat input fix</strong>: Fixed a bug where text lingered in the chat input field after submission.</li>\n<li><strong>Genie Code dashboard visualization authoring</strong>: Genie Code can now author the full set of dashboard visualization configuration options.</li>\n<li><strong>Simplified email text formatting for scheduled tasks</strong>: Email text formatting for scheduled tasks is now more viewer friendly.</li>\n</ul>",
+      "tags": [
+        "release_notes",
+        "platform",
+        "aws"
+      ],
+      "category": "release_notes",
+      "kind": "feed_entry"
+    },
+    {
+      "source_id": "docs_product_rss",
+      "source_name": "Platform & product release notes (RSS)",
+      "title": "Genie Space enhancements and bug fixes",
+      "url": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-space-enhancements-and-bug-fixes",
+      "published_at": "2026-05-14T00:00:00+00:00",
+      "summary": "<ul>\n<li><strong>Create API instruction limits raised</strong>: The create API now enforces the same limits as the UI for instruction creation. The maximum characters for query text has been raised from 20,000 to 40,000.</li>\n<li><strong>Answer now in Agent mode (Public Preview)</strong>: Users can click <strong>Answer now</strong> to stop Agent mode reasoning and get an answer based on the existing context. See <a href=\"/aws/en/genie/agent-mode\">Agent mode in Genie Spaces</a>.</li>\n<li><strong>Request review on Agent mode (Public Preview) conversations</strong>: Users can now request a review on Agent mode conversations. See <a href=\"/aws/en/genie/monitor#response-feedback\"> Response feedback</a>.</li>\n<li><strong>Conversation history bug fix</strong>: Fixed a bug where the conversation history list would only show the current conversation.</li>\n<li><strong>Genie Code citation links for monitoring</strong>: When using <strong>Analyze space usage</strong>, Genie Code responses now include citations. Click a citation to open the relevant conversation directly in the Genie Code thread. See <a href=\"/aws/en/genie/monitor#usage-trends\">Review usage and trends</a>.</li>\n</ul>",
+      "tags": [
+        "release_notes",
+        "platform",
+        "aws"
+      ],
+      "category": "release_notes",
+      "kind": "feed_entry"
+    },
+    {
       "source_id": "databricks_main_feed",
       "source_name": "Databricks Blog (main RSS)",
       "title": "Data quality is the AI strategy",
@@ -785,36 +880,6 @@
       "url": "https://www.databricks.com/blog/clinical-operations-intelligence-belongs-lakehouse",
       "published_at": "2026-05-13T18:30:00+00:00",
       "summary": "The clinical data problem is not a storage problem. Most organizations already have...",
-      "tags": [
-        "blog",
-        "product",
-        "engineering"
-      ],
-      "category": "blogs",
-      "kind": "feed_entry"
-    },
-    {
-      "source_id": "github_cli_releases",
-      "source_name": "Databricks CLI",
-      "title": "v0.299.2",
-      "url": "https://github.com/databricks/cli/releases/tag/v0.299.2",
-      "published_at": "2026-05-13T14:36:15+00:00",
-      "summary": "<p>## Release v0.299.2</p>\n\n<p>### Notable Changes\n<br />* Breaking change: `vector_search_endpoints` renamed `min_qps` to `target_qps` in DABs configuration and the `vector-search-endpoints` commands, following the SDK rename in v0.131.0. Update any `databricks.yml` using `min_qps:` to `target_qps:` and any CLI invocations using `--min-qps` to `--target-qps`.</p>\n\n<p>### CLI</p>\n\n<p>* `auth login` no longer falls back to plaintext when the OS keyring is reachable but locked. The unlock prompt shown by the probe now runs in parallel with the OAuth flow, and the token is stored in the keyring once the user has typed their password.\n<br />* `databricks auth describe` now reports where U2M (`databricks-cli`) tokens are stored: `plaintext` (`~/.databricks/token-cache.json`) or `secure` (OS keyring), and the source of the choice (env var, config setting, or default).\n<br />* Marked the default profile in the interactive pickers shown by `databricks auth switch`, `databricks auth logout`, `databricks auth token`, and `databricks auth login`, and moved it to the top of the list. `databricks auth login` and `databricks auth logout` now offer the same selectors as `databricks auth token` and `databricks auth switch` respectively.\n<br />* The interactive auth profile pickers now start in search mode so typing immediately filters the list, and the action entries (`+ Create a new profile`, `\u2192 Enter a host URL manually`) are visually distinct from real profiles and stay visible regardless of the search query.\n<br />* Shortened the host prompt label shown after `\u2192 Enter a host URL manually` in `databricks auth login` so the prompt no longer leaves stale lines on screen when typing or pasting a host URL.</p>\n\n<p>### Bundles\n<br />* Stop applying `presets.name_prefix` (and the dev-mode `[dev &lt;user&gt;]` rename) to `vector_search_endpoints` ([<a class=\"issue-link js-issue-link\" href=\"https://github.com/databricks/cli/pull/5209\">#5209</a>](<a class=\"issue-link js-issue-link\" href=\"https://github.com/databricks/cli/pull/5209\">#5209</a>)).</p>\n\n<p>* Fix `bundle generate` job to preserve nested notebook directory structure ([<a class=\"issue-link js-issue-link\" href=\"https://github.com/databricks/cli/pull/4596\">#4596</a>](<a class=\"issue-link js-issue-link\" href=\"https://github.com/databricks/cli/pull/4596\">#4596</a>))\n<br />* Propagate authentication environment (including `DATABRICKS_CONFIG_PROFILE`) to the `experimental.python` subprocess so bundle validate/deploy no longer fails with a multi-profile host ambiguity error when several profiles in `~/.databrickscfg` share the same host.\n<br />* Fixed `--force-pull` on `bundle summary` and `bundle open` so the flag bypasses the local state cache and reads state from the workspace.</p>\n\n<p>### Dependency updates</p>\n\n<p>* Bump Go toolchain to 1.25.10 ([<a class=\"issue-link js-issue-link\" href=\"https://github.com/databricks/cli/pull/5213\">#5213</a>](<a class=\"issue-link js-issue-link\" href=\"https://github.com/databricks/cli/pull/5213\">#5213</a>)).\n<br />* Bump `github.com/databricks/databricks-sdk-go` from v0.128.0 to v0.132.0.\n<br />* Bump Terraform provider to v1.115.0.</p>",
-      "tags": [
-        "github",
-        "cli",
-        "releases"
-      ],
-      "category": "github.releases",
-      "kind": "github_release"
-    },
-    {
-      "source_id": "databricks_main_feed",
-      "source_name": "Databricks Blog (main RSS)",
-      "title": "ABAC row filtering and column masking policies, governed tags, and data classification are now generally available in Unity Catalog",
-      "url": "https://www.databricks.com/blog/abac-row-filtering-and-column-masking-policies-governed-tags-and-data-classification-are-now",
-      "published_at": "2026-05-13T14:08:52+00:00",
-      "summary": "Scale data protection with automated governance in Unity CatalogAs data estates grow...",
       "tags": [
         "blog",
         "product",
@@ -912,36 +977,6 @@
       "kind": "feed_entry"
     },
     {
-      "source_id": "databricks_main_feed",
-      "source_name": "Databricks Blog (main RSS)",
-      "title": "The Rise of Sports Intelligence: How the Lakehouse Turns Tracking Data into Competitive Advantage",
-      "url": "https://www.databricks.com/blog/rise-sports-intelligence-how-lakehouse-turns-tracking-data-competitive-advantage",
-      "published_at": "2026-05-12T22:30:00+00:00",
-      "summary": "Every second of a professional basketball game now generates more than 20,000 data...",
-      "tags": [
-        "blog",
-        "product",
-        "engineering"
-      ],
-      "category": "blogs",
-      "kind": "feed_entry"
-    },
-    {
-      "source_id": "databricks_main_feed",
-      "source_name": "Databricks Blog (main RSS)",
-      "title": "How CFOs in consulting can recover margin with Databricks",
-      "url": "https://www.databricks.com/blog/how-cfos-consulting-can-recover-margin-databricks",
-      "published_at": "2026-05-12T17:00:00+00:00",
-      "summary": "Consulting firms have a profitability problem, and it isn\u2019t driven by lack of demand.Across...",
-      "tags": [
-        "blog",
-        "product",
-        "engineering"
-      ],
-      "category": "blogs",
-      "kind": "feed_entry"
-    },
-    {
       "source_id": "github_terraform_provider_releases",
       "source_name": "Databricks Terraform provider",
       "title": "v1.115.0",
@@ -993,7 +1028,7 @@
       "title": "Lakebase Autoscaling: Lakehouse Sync is now in Public Preview",
       "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/may#lakebase-autoscaling-lakehouse-sync-is-now-in-public-preview",
       "published_at": "2026-05-12T00:00:00+00:00",
-      "summary": "<p>Lakehouse Sync is now in Public Preview for Lakebase Autoscaling. Lakehouse Sync enables continuous, low-latency replication of your Lakebase Postgres tables into Unity Catalog managed Delta tables using Change Data Capture (CDC). See <a href=\"/aws/en/oltp/projects/lakehouse-sync\">Lakehouse Sync</a>.</p>",
+      "summary": "<p>Lakehouse Sync is now in Public Preview for Lakebase Autoscaling. Lakehouse Sync enables continuous, low-latency replication of your Lakebase Postgres tables into Unity Catalog managed Delta tables using Change Data Capture (CDC). See <a href=\"/aws/en/oltp/projects/lakebase-cdf\">Lakebase Change Data Feed</a>.</p>",
       "tags": [
         "release_notes",
         "platform",
@@ -1140,6 +1175,36 @@
     {
       "source_id": "docs_product_rss",
       "source_name": "Platform & product release notes (RSS)",
+      "title": "Faster package installs with %uv pip in serverless notebooks",
+      "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/may#faster-package-installs-with-uv-pip-in-serverless-notebooks",
+      "published_at": "2026-05-07T00:00:00+00:00",
+      "summary": "<p>You can now use the <code>%uv pip</code> magic command in serverless notebooks on environment version 5 or above as a faster alternative to <code>%pip</code> for Python package management. <code>%uv pip</code> is powered by the <a href=\"https://docs.astral.sh/uv/\">uv</a> package manager and shares the same notebook virtual environment as <code>%pip</code>.</p>\n<p>See <a href=\"/aws/en/libraries/notebooks-python-libraries#uv-pip\">Faster installs with <code>%uv pip</code></a>.</p>",
+      "tags": [
+        "release_notes",
+        "platform",
+        "aws"
+      ],
+      "category": "release_notes",
+      "kind": "feed_entry"
+    },
+    {
+      "source_id": "docs_product_rss",
+      "source_name": "Platform & product release notes (RSS)",
+      "title": "Standalone pipelines on serverless general compute (Beta)",
+      "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/may#standalone-pipelines-on-serverless-general-compute-beta",
+      "published_at": "2026-05-07T00:00:00+00:00",
+      "summary": "<p>Standalone pipelines, including materialized views and streaming tables, can now be created from a notebook running on serverless general compute. Standalone pipelines (renamed from pipelines on Databricks SQL) can be created using SQL or Python. Standalone pipelines are in Beta. See <a href=\"/aws/en/ldp/dbsql/compute\">Requirements for standalone pipelines</a>.</p>",
+      "tags": [
+        "release_notes",
+        "platform",
+        "aws"
+      ],
+      "category": "release_notes",
+      "kind": "feed_entry"
+    },
+    {
+      "source_id": "docs_product_rss",
+      "source_name": "Platform & product release notes (RSS)",
       "title": "Dashboard enhancements and bug fixes",
       "url": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#dashboard-enhancements-and-bug-fixes-1",
       "published_at": "2026-05-07T00:00:00+00:00",
@@ -1174,36 +1239,6 @@
       "url": "https://docs.databricks.com/aws/en/ai-bi/release-notes/2026#genie-space-enhancements",
       "published_at": "2026-05-07T00:00:00+00:00",
       "summary": "<ul>\n<li><strong>Export context as metric view</strong>: You can now export the context from a Genie Space as a metric view to centrally define your business semantics. See <a href=\"/aws/en/genie/set-up#export-metric-view\">Export a Genie Space as a metric view</a>.</li>\n<li><strong>Iframe monitoring (Beta)</strong>: Messages from iframe-embedded Genie spaces are now logged in the <strong>Monitoring</strong> tab.</li>\n<li><strong>Compliance security profile iframe embed (Beta)</strong>: Customers with compliance security profile enabled can now enable embedding Genie Spaces as an iframe. See <a href=\"/aws/en/genie/embed\">Embed a Genie Space</a>.</li>\n</ul>",
-      "tags": [
-        "release_notes",
-        "platform",
-        "aws"
-      ],
-      "category": "release_notes",
-      "kind": "feed_entry"
-    },
-    {
-      "source_id": "docs_product_rss",
-      "source_name": "Platform & product release notes (RSS)",
-      "title": "Faster package installs with %uv pip in serverless notebooks",
-      "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/may#faster-package-installs-with-uv-pip-in-serverless-notebooks",
-      "published_at": "2026-05-07T00:00:00+00:00",
-      "summary": "<p>You can now use the <code>%uv pip</code> magic command in serverless notebooks on environment version 5 or above as a faster alternative to <code>%pip</code> for Python package management. <code>%uv pip</code> is powered by the <a href=\"https://docs.astral.sh/uv/\">uv</a> package manager and shares the same notebook virtual environment as <code>%pip</code>.</p>\n<p>See <a href=\"/aws/en/libraries/notebooks-python-libraries#uv-pip\">Faster installs with <code>%uv pip</code></a>.</p>",
-      "tags": [
-        "release_notes",
-        "platform",
-        "aws"
-      ],
-      "category": "release_notes",
-      "kind": "feed_entry"
-    },
-    {
-      "source_id": "docs_product_rss",
-      "source_name": "Platform & product release notes (RSS)",
-      "title": "Standalone pipelines on serverless general compute (Beta)",
-      "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/may#standalone-pipelines-on-serverless-general-compute-beta",
-      "published_at": "2026-05-07T00:00:00+00:00",
-      "summary": "<p>Standalone pipelines, including materialized views and streaming tables, can now be created from a notebook running on serverless general compute. Standalone pipelines (renamed from pipelines on Databricks SQL) can be created using SQL or Python. Standalone pipelines are in Beta. See <a href=\"/aws/en/ldp/dbsql/compute\">Requirements for standalone pipelines</a>.</p>",
       "tags": [
         "release_notes",
         "platform",
@@ -1293,111 +1328,6 @@
       "url": "https://community.databricks.com/t5/announcements/introducing-bricktalks-tv-your-one-stop-hub-for-all-bricktalk/m-p/156172#M775",
       "published_at": "2026-05-05T14:10:31+00:00",
       "summary": "<div>Hey everyone,</div>\n<div>&nbsp;</div>\n<div>We\u2019ve just made it even easier for you to catch up on all things <strong>Bricktalk</strong>!<br /><br />You\u2019ll now find a dedicated <strong>Bricktalks TV</strong> section in the Databricks Community, where <strong>all Bricktalk session recordings</strong> will live in one place.<br /><br /><strong>What this means for you:</strong></div>\n<ul>\n<li>One central hub for every past Bricktalk session</li>\n<li>Easy binge-watching of topics you care about most</li>\n<li>A simple way to stay up to date on new sessions as they\u2019re added</li>\n</ul>\n<div><strong><span class=\"lia-unicode-emoji\" title=\":backhand_index_pointing_right:\">\ud83d\udc49 <a href=\"https://community.databricks.com/t5/bricktalks-tv/bg-p/BricktalkTV\" target=\"_self\">Check out the Bricktalks TV section</a> today under the Resources tab</strong>, explore the sessions, and let us know which topics you\u2019d like to see next.<br /><br /><strong>Thanks for being an awesome part of the Databricks Community!</strong></div>",
-      "tags": [
-        "community",
-        "announcements"
-      ],
-      "category": "community",
-      "kind": "feed_entry"
-    },
-    {
-      "source_id": "docs_product_rss",
-      "source_name": "Platform & product release notes (RSS)",
-      "title": "Outlook managed ingestion connector (Beta)",
-      "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/may#outlook-managed-ingestion-connector-beta",
-      "published_at": "2026-05-05T00:00:00+00:00",
-      "summary": "<p>The Outlook connector in Lakeflow Connect is now available in Beta. The connector allows you to ingest email data from Microsoft Outlook into Databricks. See <a href=\"/aws/en/ingestion/lakeflow-connect/outlook-overview\">Outlook connector</a>.</p>",
-      "tags": [
-        "release_notes",
-        "platform",
-        "aws"
-      ],
-      "category": "release_notes",
-      "kind": "feed_entry"
-    },
-    {
-      "source_id": "docs_product_rss",
-      "source_name": "Platform & product release notes (RSS)",
-      "title": "Alibaba Cloud Qwen3.5 122B A10B now available as a Databricks-hosted model in Public Preview",
-      "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/may#alibaba-cloud-qwen35-122b-a10b-now-available-as-a-databricks-hosted-model-in-public-preview",
-      "published_at": "2026-05-05T00:00:00+00:00",
-      "summary": "<p>Model Serving now supports Alibaba Cloud <a href=\"/aws/en/machine-learning/foundation-model-apis/supported-models#qwen35-122b-a10b\">Qwen3.5 122B A10B</a> as a Databricks-hosted model. You can access this model using <a href=\"/aws/en/machine-learning/foundation-model-apis\">Foundation Model APIs</a>.</p>\n<p>Qwen3.5 122B A10B is available in <a href=\"/aws/en/release-notes/release-types\">Public Preview</a>.</p>\n<p>Customers are responsible for ensuring their compliance with <a href=\"/aws/en/machine-learning/model-serving/acceptable-use-models\">applicable terms</a>.</p>",
-      "tags": [
-        "release_notes",
-        "platform",
-        "aws"
-      ],
-      "category": "release_notes",
-      "kind": "feed_entry"
-    },
-    {
-      "source_id": "docs_product_rss",
-      "source_name": "Platform & product release notes (RSS)",
-      "title": "GitHub managed ingestion connector (Beta)",
-      "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/may#github-managed-ingestion-connector-beta",
-      "published_at": "2026-05-05T00:00:00+00:00",
-      "summary": "<p>The GitHub connector in Lakeflow Connect is now available in Beta. The connector allows you to ingest data from GitHub into Databricks. See <a href=\"/aws/en/ingestion/lakeflow-connect/github-overview\">GitHub connector</a>.</p>",
-      "tags": [
-        "release_notes",
-        "platform",
-        "aws"
-      ],
-      "category": "release_notes",
-      "kind": "feed_entry"
-    },
-    {
-      "source_id": "docs_product_rss",
-      "source_name": "Platform & product release notes (RSS)",
-      "title": "Automatic identity management",
-      "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/may#automatic-identity-management",
-      "published_at": "2026-05-05T00:00:00+00:00",
-      "summary": "<p>Automatic identity management lets you sync users and groups from your identity provider to Databricks. Search for identities in identity federated workspaces and add them to your workspace. Group memberships stay in sync with your identity provider. Microsoft Entra ID is in Public Preview and supports service principals and nested groups. Okta support is in Private Preview. See <a href=\"/aws/en/admin/users-groups/automatic-identity-management\">Automatic identity management</a>.</p>",
-      "tags": [
-        "release_notes",
-        "platform",
-        "aws"
-      ],
-      "category": "release_notes",
-      "kind": "feed_entry"
-    },
-    {
-      "source_id": "docs_product_rss",
-      "source_name": "Platform & product release notes (RSS)",
-      "title": "Smartsheet managed ingestion connector (Beta)",
-      "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/may#smartsheet-managed-ingestion-connector-beta",
-      "published_at": "2026-05-05T00:00:00+00:00",
-      "summary": "<p>The Smartsheet connector in Lakeflow Connect is now available in Beta. The connector allows you to ingest data from Smartsheet into Databricks. See <a href=\"/aws/en/ingestion/lakeflow-connect/smartsheet-overview\">Smartsheet connector</a>.</p>",
-      "tags": [
-        "release_notes",
-        "platform",
-        "aws"
-      ],
-      "category": "release_notes",
-      "kind": "feed_entry"
-    },
-    {
-      "source_id": "github_delta_releases",
-      "source_name": "Delta Lake",
-      "title": "dbi-20260504-49bde9e8e",
-      "url": "https://github.com/delta-io/delta/releases/tag/dbi-20260504-49bde9e8e",
-      "published_at": "2026-05-04T23:25:22+00:00",
-      "summary": "<p>add tag</p>",
-      "tags": [
-        "github",
-        "delta",
-        "open_source",
-        "releases"
-      ],
-      "category": "github.related_orgs",
-      "kind": "github_release"
-    },
-    {
-      "source_id": "community_announcements_rss",
-      "source_name": "Databricks Community \u2014 announcements",
-      "title": "CUSTOMER STORY | Elliptic: Protect crypto assets with governed AI",
-      "url": "https://community.databricks.com/t5/announcements/customer-story-elliptic-protect-crypto-assets-with-governed-ai/m-p/156081#M773",
-      "published_at": "2026-05-04T14:06:42+00:00",
-      "summary": "<p><span>\"</span><i><span>Agent Bricks gave us the building blocks to rapidly build Elliptic's copilot, which explains wallet risk in natural language for fast, accurate decisions, with governance built in from day one.</span></i><span>\"<br /></span><strong>&nbsp; &nbsp; &nbsp; &nbsp; - Amar Chandarana, Senior Product Manager, Elliptic</strong></p>\n<p><strong>Elliptic</strong><span>, a global leader in blockchain analytics and digital asset compliance, used </span><strong>Agent Bricks on Databricks</strong><span> to build a governed copilot that explains wallet risk in clear, neutral language helping compliance teams resolve high\u2011risk screenings </span><strong>2x faster</strong><span> and cut the time to complete a </span><strong>Suspicious Activity Report (SAR) by 40%</strong><span>, without lowering the bar on regulatory standards.</span></p>\n<p><font size=\"4\"><strong>Key highlights:</strong></font></p>\n<ul>\n<li style=\"font-weight: 400;\"><strong>2x faster high\u2011risk reviews:</strong><span> Elliptic\u2019s copilot summarizes wallet and transaction activity, highlights exposure paths and surfaces key risk factors so analysts can reach consistent decisions in about half the time.</span></li>\n<li style=\"font-weight: 400;\"><strong>40% less time per SAR:</strong><span> Neutral, report\u2011ready narratives aligned to each client\u2019s risk appetite reduce manual drafting effort while preserving the detail regulators expect.</span></li>\n<li style=\"font-weight: 400;\"><strong>Traceable, evaluated AI:</strong><span> Using </span><strong>Managed MLflow</strong><span> for tracing and evaluation, every copilot response is logged with prompts, intermediate steps and safety scores, making outputs explainable and auditable for sensitive use cases.</span></li>\n<li style=\"font-weight: 400;\"><strong>Built on Agent Bricks and Databricks Platform:</strong><span> With </span><strong>Agent Bricks, Foundational Models, Model Serving and Unity Catalog</strong><span>, Elliptic scaled from experiments to production\u2011grade, governed AI agents without building custom observability and governance tooling from scratch.</span></li>\n</ul>\n<p><span>Want to see how Elliptic is using governed AI agents to scale crypto compliance without sacrificing trust?&nbsp;</span></p>\n<p class=\"p8i6j01 paragraph\"><a href=\"https://www.databricks.com/customers/elliptic?utm_source=bambu&amp;utm_medium=social&amp;utm_campaign=advocacy\" rel=\"noopener\" style=\"background-color: #ff3621; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; font-weight: bold; display: inline-block;\" target=\"_blank\"><span class=\"lia-unicode-emoji\" title=\":link:\">\ud83d\udd17 Check out the full story&nbsp;<span class=\"lia-unicode-emoji\" title=\":backhand_index_pointing_left:\">\ud83d\udc48</a>&nbsp;</p>",
       "tags": [
         "community",
         "announcements"
@@ -2567,6 +2497,76 @@
     {
       "source_id": "docs_platform_monthly_index",
       "source_name": "Platform release notes (monthly index)",
+      "title": "Outlook managed ingestion connector (Beta)",
+      "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/may#outlook-managed-ingestion-connector-beta",
+      "published_at": null,
+      "summary": null,
+      "tags": [
+        "release_notes",
+        "platform"
+      ],
+      "category": "release_notes",
+      "kind": "html_link"
+    },
+    {
+      "source_id": "docs_platform_monthly_index",
+      "source_name": "Platform release notes (monthly index)",
+      "title": "Alibaba Cloud Qwen3.5 122B A10B now available as a Databricks-hosted model in Public Preview",
+      "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/may#alibaba-cloud-qwen35-122b-a10b-now-available-as-a-databricks-hosted-model-in-public-preview",
+      "published_at": null,
+      "summary": null,
+      "tags": [
+        "release_notes",
+        "platform"
+      ],
+      "category": "release_notes",
+      "kind": "html_link"
+    },
+    {
+      "source_id": "docs_platform_monthly_index",
+      "source_name": "Platform release notes (monthly index)",
+      "title": "GitHub managed ingestion connector (Beta)",
+      "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/may#github-managed-ingestion-connector-beta",
+      "published_at": null,
+      "summary": null,
+      "tags": [
+        "release_notes",
+        "platform"
+      ],
+      "category": "release_notes",
+      "kind": "html_link"
+    },
+    {
+      "source_id": "docs_platform_monthly_index",
+      "source_name": "Platform release notes (monthly index)",
+      "title": "Automatic identity management",
+      "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/may#automatic-identity-management",
+      "published_at": null,
+      "summary": null,
+      "tags": [
+        "release_notes",
+        "platform"
+      ],
+      "category": "release_notes",
+      "kind": "html_link"
+    },
+    {
+      "source_id": "docs_platform_monthly_index",
+      "source_name": "Platform release notes (monthly index)",
+      "title": "Smartsheet managed ingestion connector (Beta)",
+      "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/may#smartsheet-managed-ingestion-connector-beta",
+      "published_at": null,
+      "summary": null,
+      "tags": [
+        "release_notes",
+        "platform"
+      ],
+      "category": "release_notes",
+      "kind": "html_link"
+    },
+    {
+      "source_id": "docs_platform_monthly_index",
+      "source_name": "Platform release notes (monthly index)",
       "title": "Databricks Runtime 18.2 is now GA",
       "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/may#databricks-runtime-182-is-now-ga",
       "published_at": null,
@@ -2803,34 +2803,6 @@
       "kind": "html_link"
     },
     {
-      "source_id": "docs_platform_monthly_index",
-      "source_name": "Platform release notes (monthly index)",
-      "title": "Manage Supervisor Agent programmatically with the Databricks SDK (Beta)",
-      "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/april#manage-supervisor-agent-programmatically-with-the-databricks-sdk-beta",
-      "published_at": null,
-      "summary": null,
-      "tags": [
-        "release_notes",
-        "platform"
-      ],
-      "category": "release_notes",
-      "kind": "html_link"
-    },
-    {
-      "source_id": "docs_platform_monthly_index",
-      "source_name": "Platform release notes (monthly index)",
-      "title": "OpenAI GPT-5.5 and GPT-5.5 Pro now available as Databricks-hosted models",
-      "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/april#openai-gpt-55-and-gpt-55-pro-now-available-as-databricks-hosted-models",
-      "published_at": null,
-      "summary": null,
-      "tags": [
-        "release_notes",
-        "platform"
-      ],
-      "category": "release_notes",
-      "kind": "html_link"
-    },
-    {
       "source_id": "docs_whats_coming",
       "source_name": "What's coming (preview roadmap)",
       "title": "\u00e6\u0097\u00a5\u00e6\u009c\u00ac\u00e8\u00aa\u009e",
@@ -2938,8 +2910,8 @@
     {
       "source_id": "docs_whats_coming",
       "source_name": "What's coming (preview roadmap)",
-      "title": "Lakehouse Sync",
-      "url": "https://docs.databricks.com/aws/en/oltp/projects/lakehouse-sync",
+      "title": "Lakebase Change Data Feed",
+      "url": "https://docs.databricks.com/aws/en/oltp/projects/lakebase-cdf",
       "published_at": null,
       "summary": null,
       "tags": [
@@ -6824,6 +6796,20 @@
         "talks"
       ],
       "category": "events_and_media",
+      "kind": "html_link"
+    },
+    {
+      "source_id": "databricks_trust_status",
+      "source_name": "Databricks trust & status",
+      "title": "ES-1924741",
+      "url": "https://status.databricks.com/pages/incident/5cf02dde58a00904bda41926/6a0bb49f6ba3c405fd184a63",
+      "published_at": null,
+      "summary": null,
+      "tags": [
+        "status",
+        "incidents"
+      ],
+      "category": "status_and_apis",
       "kind": "html_link"
     }
   ]
