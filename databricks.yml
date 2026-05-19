@@ -1,0 +1,25 @@
+# Declarative Automation Bundle — deploy with:
+#   databricks bundle validate
+#   databricks bundle deploy -t dev --profile <PROFILE>
+#   databricks bundle run newsletter -t dev --profile <PROFILE>
+# Or: databricks apps deploy -t dev --profile <PROFILE>
+
+bundle:
+  name: databricks_newsletter
+
+resources:
+  apps:
+    newsletter:
+      name: db-newsletter
+      description: Browse Databricks platform updates, blogs, and releases
+      source_code_path: .
+      permissions:
+        - level: CAN_USE
+          group_name: users
+
+targets:
+  dev:
+    mode: development
+    default: true
+  prod:
+    mode: production

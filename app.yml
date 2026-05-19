@@ -1,0 +1,10 @@
+# Databricks Apps runtime manifest (https://docs.databricks.com/dev-tools/databricks-apps/app-runtime)
+# .yml and .yaml are both supported; must live at the project root.
+
+command:
+  - python
+  - app.py
+
+env:
+  - name: NEWSLETTER_DATA_FILE
+    value: output.json

@@ -1,3 +1,5 @@
+# Databricks Apps installs this file at startup. The UI server (app.py) uses stdlib only;
+# collector dependencies are included so you can refresh data from a notebook/job later.
 beautifulsoup4>=4.12
 feedparser>=6.0
 PyYAML>=6.0

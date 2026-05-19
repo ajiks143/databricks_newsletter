@@ -1,4 +1,4 @@
-"""Serve the newsletter UI and output.json locally."""
+"""Serve the newsletter UI and output.json locally or on Databricks Apps."""
 
 from __future__ import annotations
 
@@ -29,6 +29,34 @@ class NewsletterHandler(SimpleHTTPRequestHandler):
         super().log_message(format, *args)
 
 
+def run_server(
+    *,
+    host: str = "0.0.0.0",
+    port: int = 8000,
+    data_path: Path | None = None,
+    root: Path | None = None,
+) -> None:
+    """Start the HTTP server (blocks until interrupted)."""
+    project_root = root or _project_root()
+    data_file = data_path or (project_root / "output.json")
+
+    if not data_file.is_file():
+        print(f"Warning: data file not found: {data_file}")
+    if not (project_root / "web" / "index.html").is_file():
+        raise SystemExit(f"UI not found at {project_root / 'web' / 'index.html'}")
+
+    handler = partial(NewsletterHandler, directory=str(project_root))
+    server = ThreadingHTTPServer((host, port), handler)
+    print(f"Serving newsletter UI at http://{host}:{port}/")
+    print(f"Data file: {data_file}")
+    try:
+        server.serve_forever()
+    except KeyboardInterrupt:
+        print("\nStopped.")
+    finally:
+        server.server_close()
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Serve the Databricks newsletter UI.")
     parser.add_argument("--host", default="127.0.0.1")
@@ -40,24 +68,7 @@ def main(argv: list[str] | None = None) -> int:
         help="Path to collection JSON (served as /output.json from project root)",
     )
     args = parser.parse_args(argv)
-
-    root = _project_root()
-    if not args.data.is_file():
-        print(f"Warning: data file not found: {args.data}")
-    if not (root / "web" / "index.html").is_file():
-        raise SystemExit(f"UI not found at {root / 'web' / 'index.html'}")
-
-    handler = partial(NewsletterHandler, directory=str(root))
-    server = ThreadingHTTPServer((args.host, args.port), handler)
-    url = f"http://{args.host}:{args.port}/"
-    print(f"Serving newsletter UI at {url}")
-    print(f"Data file: {args.data}")
-    try:
-        server.serve_forever()
-    except KeyboardInterrupt:
-        print("\nStopped.")
-    finally:
-        server.server_close()
+    run_server(host=args.host, port=args.port, data_path=args.data)
     return 0
 
 
