@@ -46,7 +46,7 @@ Optional: set `GITHUB_TOKEN` for higher GitHub API rate limits when collecting.
 ## Installation
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/ajiks143/databricks_newsletter.git
 cd databricks_newsletter
 
 python3 -m venv .venv
