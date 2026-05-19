@@ -45,13 +45,6 @@ blogs:
     priority: medium
     enabled: false  # redirects to login; re-enable if you have authenticated access
 
-  - id: databricks_whats_new
-    name: What's New on Databricks
-    type: html_index
-    url: https://www.databricks.com/product/whats-new
-    tags: [product, announcements]
-    priority: high
-
 # ---------------------------------------------------------------------------
 # Documentation & platform release notes
 # ---------------------------------------------------------------------------
@@ -173,13 +166,6 @@ community:
     url: https://community.databricks.com/rss/board?board.id=announcements
     tags: [community, announcements]
     priority: high
-
-  - id: community_get_started
-    name: Databricks Community — Get started
-    type: html_index
-    url: https://community.databricks.com/t5/get-started-discussions/bd-p/get-started
-    tags: [community]
-    priority: low
 
 # ---------------------------------------------------------------------------
 # GitHub — official Databricks org (releases & activity)
