@@ -1,0 +1,313 @@
+# Databricks newsletter — data source configuration
+# Used by scrapers to collect platform updates, blogs, releases, and repos.
+#
+# Source types:
+#   rss / atom     — feed URL (preferred; stable and efficient)
+#   html_index     — listing page to parse when no feed exists
+#   github_releases — GitHub releases Atom feed per repository
+#   github_org     — GitHub API org endpoint (requires token for higher rate limits)
+
+version: "1.0"
+
+defaults:
+  enabled: true
+  # How far back to consider items when building an edition (days)
+  lookback_days: 14
+  request_timeout_seconds: 30
+  user_agent: "DatabricksNewsletterBot/1.0 (+https://github.com/your-org/databricks_newsletter)"
+
+# ---------------------------------------------------------------------------
+# Official blog & marketing content
+# ---------------------------------------------------------------------------
+blogs:
+  - id: databricks_main_feed
+    name: Databricks Blog (main RSS)
+    type: rss
+    url: https://www.databricks.com/feed
+    tags: [blog, product, engineering]
+    priority: high
+
+  - id: databricks_blog_index
+    name: Databricks Blog (HTML index — fallback)
+    type: html_index
+    url: https://www.databricks.com/blog
+    tags: [blog]
+    priority: medium
+    scrape:
+      note: "Use when RSS misses items; parse article cards and publish dates."
+
+  - id: databricks_learn_feed
+    name: Databricks Learn
+    type: rss
+    url: https://learn.databricks.com/feed
+    tags: [blog, tutorials, training]
+    priority: medium
+    enabled: false  # redirects to login; re-enable if you have authenticated access
+
+  - id: databricks_whats_new
+    name: What's New on Databricks
+    type: html_index
+    url: https://www.databricks.com/product/whats-new
+    tags: [product, announcements]
+    priority: high
+
+# ---------------------------------------------------------------------------
+# Documentation & platform release notes
+# ---------------------------------------------------------------------------
+release_notes:
+  - id: docs_product_rss
+    name: Platform & product release notes (RSS)
+    type: rss
+    url: https://docs.databricks.com/aws/en/feed.xml
+    tags: [release_notes, platform, aws]
+    priority: high
+    notes: "English-only feed; individual items link to monthly product pages."
+
+  - id: docs_release_notes_hub
+    name: Release notes hub
+    type: html_index
+    url: https://docs.databricks.com/aws/en/release-notes/
+    tags: [release_notes]
+    priority: medium
+
+  - id: docs_platform_monthly_index
+    name: Platform release notes (monthly index)
+    type: html_index
+    url: https://docs.databricks.com/aws/en/release-notes/product/
+    tags: [release_notes, platform]
+    priority: medium
+
+  - id: docs_whats_coming
+    name: What's coming (preview roadmap)
+    type: html_index
+    url: https://docs.databricks.com/aws/en/release-notes/whats-coming
+    tags: [release_notes, preview, roadmap]
+    priority: high
+
+  - id: docs_runtime_versions
+    name: Databricks Runtime versions & compatibility
+    type: html_index
+    url: https://docs.databricks.com/aws/en/release-notes/runtime/
+    tags: [release_notes, runtime, dbr]
+    priority: high
+
+# Feature-specific release note sections (no dedicated RSS; scrape or follow hub links)
+feature_release_notes:
+  - id: docs_ai_bi
+    name: AI/BI release notes
+    type: html_index
+    url: https://docs.databricks.com/aws/en/ai-bi/release-notes/
+    tags: [release_notes, ai_bi, dashboards, genie]
+
+  - id: docs_databricks_sql
+    name: Databricks SQL release notes
+    type: html_index
+    url: https://docs.databricks.com/aws/en/sql/release-notes/
+    tags: [release_notes, sql, warehousing]
+
+  - id: docs_dev_tools
+    name: Dev tools & SDKs release notes
+    type: html_index
+    url: https://docs.databricks.com/aws/en/release-notes/dev-tools/
+    tags: [release_notes, sdk, cli, ide]
+
+  - id: docs_dabs
+    name: Declarative Automation Bundles (DABs)
+    type: html_index
+    url: https://docs.databricks.com/aws/en/release-notes/dev-tools/bundles
+    tags: [release_notes, dabs, iac]
+
+  - id: docs_dbconnect
+    name: Databricks Connect release notes
+    type: html_index
+    url: https://docs.databricks.com/aws/en/release-notes/dbconnect/
+    tags: [release_notes, dbconnect]
+
+  - id: docs_lakeflow_pipelines
+    name: Lakeflow Spark Declarative Pipelines (SDP/DLT)
+    type: html_index
+    url: https://docs.databricks.com/aws/en/release-notes/dlt/
+    tags: [release_notes, pipelines, lakeflow, etl]
+
+  - id: docs_serverless
+    name: Serverless compute release notes
+    type: html_index
+    url: https://docs.databricks.com/aws/en/release-notes/serverless/
+    tags: [release_notes, serverless]
+
+  - id: docs_feature_store
+    name: Feature Store release notes
+    type: html_index
+    url: https://docs.databricks.com/aws/en/release-notes/feature-store/databricks-feature-store
+    tags: [release_notes, ml, feature_store]
+
+  - id: docs_govcloud
+    name: AWS GovCloud release notes
+    type: html_index
+    url: https://docs.databricks.com/aws/en/release-notes/gov-cloud/
+    tags: [release_notes, govcloud, compliance]
+
+# Alternate cloud docs (optional; disable if newsletter is AWS-only)
+  - id: docs_gcp_release_notes
+    name: GCP release notes hub
+    type: html_index
+    url: https://docs.databricks.com/gcp/en/release-notes/
+    tags: [release_notes, gcp]
+    enabled: false
+
+  - id: docs_azure_release_notes
+    name: Azure release notes hub
+    type: html_index
+    url: https://docs.microsoft.com/azure/databricks/release-notes/
+    tags: [release_notes, azure]
+    enabled: false
+
+# ---------------------------------------------------------------------------
+# Community & support channels
+# ---------------------------------------------------------------------------
+community:
+  - id: community_announcements_rss
+    name: Databricks Community — announcements
+    type: rss
+    url: https://community.databricks.com/rss/board?board.id=announcements
+    tags: [community, announcements]
+    priority: high
+
+  - id: community_get_started
+    name: Databricks Community — Get started
+    type: html_index
+    url: https://community.databricks.com/t5/get-started-discussions/bd-p/get-started
+    tags: [community]
+    priority: low
+
+# ---------------------------------------------------------------------------
+# GitHub — official Databricks org (releases & activity)
+# ---------------------------------------------------------------------------
+github:
+  org_api:
+    - id: github_databricks_org
+      name: databricks GitHub organization
+      type: github_org
+      url: https://api.github.com/orgs/databricks/repos
+      tags: [github, open_source]
+      scrape:
+        sort: updated
+        per_page: 30
+
+  releases:
+    - id: github_cli_releases
+      name: Databricks CLI
+      type: atom
+      url: https://github.com/databricks/cli/releases.atom
+      repo: databricks/cli
+      tags: [github, cli, releases]
+      priority: high
+
+    - id: github_sdk_py_releases
+      name: Databricks SDK for Python
+      type: atom
+      url: https://github.com/databricks/databricks-sdk-py/releases.atom
+      repo: databricks/databricks-sdk-py
+      tags: [github, sdk, python, releases]
+      priority: high
+
+    - id: github_sdk_go_releases
+      name: Databricks SDK for Go
+      type: atom
+      url: https://github.com/databricks/databricks-sdk-go/releases.atom
+      repo: databricks/databricks-sdk-go
+      tags: [github, sdk, go, releases]
+      priority: medium
+
+    - id: github_terraform_provider_releases
+      name: Databricks Terraform provider
+      type: atom
+      url: https://github.com/databricks/terraform-provider-databricks/releases.atom
+      repo: databricks/terraform-provider-databricks
+      tags: [github, terraform, iac, releases]
+      priority: high
+
+    - id: github_databricks_sql_connector_releases
+      name: Databricks SQL Connector for Python
+      type: atom
+      url: https://github.com/databricks/databricks-sql-python/releases.atom
+      repo: databricks/databricks-sql-python
+      tags: [github, sql, connector, releases]
+      priority: medium
+
+    - id: github_mlflow_releases
+      name: MLflow
+      type: atom
+      url: https://github.com/mlflow/mlflow/releases.atom
+      repo: mlflow/mlflow
+      tags: [github, mlflow, ml, releases]
+      priority: high
+
+    - id: github_mcp_server_releases
+      name: Databricks MCP server
+      type: atom
+      url: https://github.com/databricks/databricks-mcp/releases.atom
+      repo: databricks/databricks-mcp
+      tags: [github, mcp, ai, releases]
+      priority: medium
+      enabled: false  # repository not public yet
+
+# Related open-source projects (Delta, Unity Catalog ecosystem)
+  related_orgs:
+    - id: github_delta_releases
+      name: Delta Lake
+      type: atom
+      url: https://github.com/delta-io/delta/releases.atom
+      repo: delta-io/delta
+      tags: [github, delta, open_source, releases]
+      priority: medium
+
+    - id: github_unitycatalog_releases
+      name: Unity Catalog (OSS)
+      type: atom
+      url: https://github.com/unitycatalog/unitycatalog/releases.atom
+      repo: unitycatalog/unitycatalog
+      tags: [github, unity_catalog, open_source, releases]
+      priority: medium
+
+# ---------------------------------------------------------------------------
+# Events, media, and external references
+# ---------------------------------------------------------------------------
+events_and_media:
+  - id: databricks_events
+    name: Databricks events & webinars
+    type: html_index
+    url: https://www.databricks.com/events
+    tags: [events, webinars]
+
+  - id: databricks_data_ai_summit
+    name: Data + AI Summit
+    type: html_index
+    url: https://www.databricks.com/dataaisummit
+    tags: [events, summit]
+
+  - id: youtube_databricks
+    name: Databricks YouTube channel
+    type: html_index
+    url: https://www.youtube.com/@Databricks/videos
+    tags: [video, talks]
+    priority: low
+    notes: "No official RSS; consider YouTube Data API for automation."
+
+# ---------------------------------------------------------------------------
+# API & status (optional monitors)
+# ---------------------------------------------------------------------------
+status_and_apis:
+  - id: databricks_trust_status
+    name: Databricks trust & status
+    type: html_index
+    url: https://status.databricks.com/
+    tags: [status, incidents]
+    priority: low
+
+  - id: databricks_docs_api_reference
+    name: Databricks REST API reference (changelog via docs)
+    type: html_index
+    url: https://docs.databricks.com/api/workspace/introduction
+    tags: [api, docs]
+    priority: low

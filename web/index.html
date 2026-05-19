@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Databricks Newsletter</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/web/styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-top">
+        <div>
+          <h1>Databricks <span>Newsletter</span></h1>
+          <p class="subtitle">Browse collected platform updates, blogs, and releases</p>
+        </div>
+        <p class="stats" id="stats">Loading…</p>
+      </div>
+      <div class="search-row">
+        <div class="search-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" />
+            <path d="M20 20l-3-3" />
+          </svg>
+          <input
+            id="search"
+            type="search"
+            placeholder="Search title, summary, source, URL…"
+            autocomplete="off"
+          />
+        </div>
+        <select id="sort" aria-label="Sort order">
+          <option value="date-desc">Newest first</option>
+          <option value="date-asc">Oldest first</option>
+          <option value="title-asc">Title A–Z</option>
+        </select>
+      </div>
+    </header>
+
+    <section class="filters" aria-label="Filter by tag">
+      <div class="filters-header">
+        <h2>Tags</h2>
+        <button type="button" id="clear-tags" class="hidden">Clear filters</button>
+      </div>
+      <div class="tag-list" id="tag-list"></div>
+    </section>
+
+    <main class="main">
+      <div id="alerts"></div>
+      <div id="results"></div>
+    </main>
+
+    <script src="/web/app.js" type="module"></script>
+  </body>
+</html>
